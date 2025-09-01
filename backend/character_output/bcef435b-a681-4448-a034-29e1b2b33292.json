@@ -1,0 +1,28 @@
+{
+  "task_id": "bcef435b-a681-4448-a034-29e1b2b33292",
+  "characters": [
+    {
+      "id": "88b47911-377b-4663-baf7-168d21f43f0c",
+      "image": "[[255 255 255 ... 255 255 255]\n [255 255 255 ... 255 255 255]\n [255 255 255 ... 255 255 255]\n ...\n [255 255 255 ... 255 255 255]\n [255 255 255 ... 255 255 255]\n [255 255 255 ... 255 255 255]]",
+      "bounding_box": {
+        "x": 0,
+        "y": 0,
+        "width": 800,
+        "height": 200
+      },
+      "area": 158978.0,
+      "aspect_ratio": 4.0,
+      "position": 0,
+      "ocr": {
+        "text": "",
+        "confidence": 0,
+        "is_reliable": false,
+        "raw_confidences": []
+      },
+      "image_base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAAAAACPAi4CAAAAj0lEQVRYCaXBQRHDQADEMBtACYX/hFABOAhu7rGSsTE2xsbYGBtjY2yMjbExNsbG2BgbY2NsjI2xMTbGxtgYG2NjbIyNcfX/cWZsjI2xMa7ehzNjY1y9D2fGxtgYG2NjbIyNsTE2xsbYGBtjY2yMjbExNsbG2BgbY2NsjI2xMTbGxtgYG2NjbIyNsTE2xuYDkoRDAcjy2CIAAAAASUVORK5CYII="
+    }
+  ],
+  "character_count": 1,
+  "reliable_characters": 0,
+  "processing_status": "completed"
+}
